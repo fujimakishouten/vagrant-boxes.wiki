@@ -1,4 +1,4 @@
-## Error on vagrant up
+## Getting error on vagrant up
 Getting a following error on ```vagrant up```
 
 ```
