@@ -1,4 +1,3 @@
-# Trouble shooting
 ## Error on vagrant up
 Getting a following error on ```vagrant up```
 
