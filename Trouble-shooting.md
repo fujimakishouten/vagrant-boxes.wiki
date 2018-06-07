@@ -17,6 +17,7 @@ The error output from the command was:
 mount: /vagrant: unknown filesystem type 'vboxsf'.
 ```
 
+### Solution
 1. Update VirtualBox to latest version.
 2. Install ```vagrant-vbguest``` plugin to Vagrant.
 ```
