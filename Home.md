@@ -1,1 +1,1 @@
-* Trouble shooting
+* [Trouble shooting](https://github.com/fujimakishouten/vagrant-boxes/wiki/Trouble-shooting)
